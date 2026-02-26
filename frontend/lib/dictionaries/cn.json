@@ -1,0 +1,107 @@
+{
+  "brand": "瑞活堂",
+  "tagline": "生活应当健康与美丽",
+  "nav": {
+    "home": "首页",
+    "product": "产品",
+    "subscription": "订阅",
+    "faq": "常见问题",
+    "privacy": "隐私政策",
+    "terms": "条款条件"
+  },
+  "hero": {
+    "title": "为现代亚洲生活打造的每日仪式感健康方案",
+    "subtitle": "坚持胜于奇迹。洁净配方。可持续健康。",
+    "cta": "选购仪式"
+  },
+  "home": {
+    "ctaSecondary": "了解订阅",
+    "pill1": "洁净配方",
+    "pill2": "现代亚洲生活",
+    "pill3": "可持续健康",
+    "priceLabelMyr": "马来西亚",
+    "priceNoteMyr": "本地 MYR 价格",
+    "priceLabelSgd": "新加坡",
+    "priceNoteSgd": "本地 SGD 价格",
+    "ritualTitle": "三步每日仪式",
+    "ritualSubtitle": "轻盈、稳定，真正适配日常节奏。",
+    "ritualItems": [
+      "晨间平衡",
+      "午间清晰",
+      "晚间修复"
+    ],
+    "ritualDescriptions": [
+      "以温和补给开启清爽能量。",
+      "在日常中保持稳定与专注。",
+      "夜晚修复，为明日蓄能。"
+    ],
+    "collectionTitle": "产品系列",
+    "collectionSubtitle": "为您的每日健康仪式精选的补充剂。",
+    "pillarsTitle": "我们的仪式标准",
+    "pillarsSubtitle": "简约、专注，为长期健康而生。",
+    "pillars": [
+      "坚持胜于奇迹",
+      "洁净配方，不堆叠",
+      "现代亚洲生活灵感",
+      "可持续健康理念"
+    ],
+    "subscriptionTitle": "会员享有更安心的仪式服务",
+    "subscriptionSubtitle": "月度配送、会员价格、随时管理。",
+    "subscriptionCta": "开始订阅"
+  },
+  "ingredients": {
+    "title": "纯净成分",
+    "collagen": "胶原蛋白肽",
+    "hyaluronic": "透明质酸",
+    "vitaminC": "维生素 C",
+    "strawberry": "草莓提取物"
+  },
+  "benefits": {
+    "title": "焕发内在光彩",
+    "brighten": "提亮肤色",
+    "antioxidant": "抗氧化",
+    "elasticity": "提升弹性",
+    "lines": "抚平细纹"
+  },
+  "products": {
+    "marine-collagen": {
+      "name": "海洋胶原蛋白+",
+      "description": "纯净水解海洋胶原肽，提升肌肤弹性与水润度。"
+    },
+    "pomegranate-collagen": {
+      "name": "红石榴焕彩",
+      "description": "富含抗氧化剂的红石榴提取物，融合优质胶原蛋白。"
+    },
+    "collagen-coffee": {
+      "name": "仪式咖啡",
+      "description": "注入护肤胶原蛋白的每日咖啡因能量。"
+    },
+    "probiotics": {
+      "name": "每日平衡",
+      "description": "支持肠道健康与内在清透的基础益生菌。"
+    },
+    "superfood-powder": {
+      "name": "超级食物绿粉",
+      "description": "高营养绿色混合粉，赋予活力与生机。"
+    },
+    "tea-set": {
+      "name": "早晚茶",
+      "description": "早茶唤醒，晚茶修复。"
+    }
+  },
+  "product": {
+    "title": "瑞活堂每日仪式",
+    "description": "以简约洁净配方打造的日常营养，稳健持久。"
+  },
+  "subscription": {
+    "title": "订阅更省心",
+    "description": "灵活月度配送，随时取消。"
+  },
+  "faq": {
+    "title": "常见问题"
+  },
+  "legal": {
+    "privacy": "隐私政策",
+    "terms": "条款条件"
+  }
+}

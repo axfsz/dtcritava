@@ -1,0 +1,107 @@
+{
+  "brand": "RITAVA",
+  "tagline": "Hidup Perlu Sihat & Cantik",
+  "nav": {
+    "home": "Laman Utama",
+    "product": "Produk",
+    "subscription": "Langganan",
+    "faq": "Soalan Lazim",
+    "privacy": "Dasar Privasi",
+    "terms": "Terma & Syarat"
+  },
+  "hero": {
+    "title": "Ritual Harian Kesihatan untuk Gaya Hidup Asia Moden",
+    "subtitle": "Konsisten mengatasi keajaiban. Formulasi bersih. Kesejahteraan lestari.",
+    "cta": "Beli Ritual"
+  },
+  "home": {
+    "ctaSecondary": "Lihat Langganan",
+    "pill1": "Formulasi bersih",
+    "pill2": "Gaya hidup Asia moden",
+    "pill3": "Kesejahteraan lestari",
+    "priceLabelMyr": "Malaysia",
+    "priceNoteMyr": "Harga tempatan MYR",
+    "priceLabelSgd": "Singapura",
+    "priceNoteSgd": "Harga tempatan SGD",
+    "ritualTitle": "Ritual Harian 3 Langkah",
+    "ritualSubtitle": "Ringan, konsisten, sesuai dengan rutin sebenar.",
+    "ritualItems": [
+      "Keseimbangan Pagi",
+      "Kejelasan Tengah Hari",
+      "Pemulihan Malam"
+    ],
+    "ritualDescriptions": [
+      "Mulakan hari dengan tenaga bersih dan nutrisi lembut.",
+      "Kekal fokus dengan sokongan yang tenang dan stabil.",
+      "Tenangkan diri dengan bahan pemulihan berkualiti."
+    ],
+    "collectionTitle": "Koleksi Kami",
+    "collectionSubtitle": "Suplemen terpilih untuk ritual kesihatan harian anda.",
+    "pillarsTitle": "Standard Ritual Kami",
+    "pillarsSubtitle": "Minimal, bermakna, dan dibina untuk kesejahteraan harian.",
+    "pillars": [
+      "Konsisten mengatasi keajaiban",
+      "Formulasi bersih tanpa lebihan",
+      "Inspirasi gaya hidup Asia moden",
+      "Pendekatan kesejahteraan lestari"
+    ],
+    "subscriptionTitle": "Ahli Terima Penjagaan Ritual Keutamaan",
+    "subscriptionSubtitle": "Penghantaran bulanan, harga ahli, urus fleksibel.",
+    "subscriptionCta": "Mulakan Langganan"
+  },
+  "ingredients": {
+    "title": "Ramuan Asli",
+    "collagen": "Peptida Kolagen",
+    "hyaluronic": "Asid Hialuronik",
+    "vitaminC": "Vitamin C",
+    "strawberry": "Ekstrak Strawberi"
+  },
+  "benefits": {
+    "title": "Serlahkan Seri Dalaman",
+    "brighten": "Mencerahkan Kulit",
+    "antioxidant": "Anti-Oksidan",
+    "elasticity": "Meningkatkan Keanjalan",
+    "lines": "Menghaluskan Garis Halus"
+  },
+  "products": {
+    "marine-collagen": {
+      "name": "Kolagen Marin+",
+      "description": "Peptida kolagen marin tulen untuk keanjalan dan kelembapan kulit."
+    },
+    "pomegranate-collagen": {
+      "name": "Delima Berseri",
+      "description": "Ekstrak delima kaya antioksidan diadun dengan kolagen premium."
+    },
+    "collagen-coffee": {
+      "name": "Kopi Ritual",
+      "description": "Tenaga kafein harian anda disuntik dengan kolagen mesra kulit."
+    },
+    "probiotics": {
+      "name": "Keseimbangan Harian",
+      "description": "Probiotik penting untuk kesihatan usus dan kejelasan dalaman."
+    },
+    "superfood-powder": {
+      "name": "Serbuk Sayuran Super",
+      "description": "Campuran sayuran padat nutrien untuk tenaga dan kecergasan."
+    },
+    "tea-set": {
+      "name": "Teh Pagi & Malam",
+      "description": "Bangkit dengan Teh Pagi dan pulih dengan Teh Malam."
+    }
+  },
+  "product": {
+    "title": "Ritual Harian RITAVA",
+    "description": "Formulasi bersih dan minimal untuk kesejahteraan harian anda."
+  },
+  "subscription": {
+    "title": "Langgan & Jimat",
+    "description": "Penghantaran bulanan fleksibel. Batal bila-bila."
+  },
+  "faq": {
+    "title": "Soalan Lazim"
+  },
+  "legal": {
+    "privacy": "Dasar Privasi",
+    "terms": "Terma & Syarat"
+  }
+}

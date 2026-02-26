@@ -1,0 +1,62 @@
+version: "3.9"
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_BACKEND_URL=http://localhost:5000
+      - NEXT_PUBLIC_SITE_URL=http://localhost:3000
+      - NEXT_PUBLIC_META_PIXEL_ID=
+      - NEXT_PUBLIC_TIKTOK_PIXEL_ID=
+      - NEXT_PUBLIC_PRICE_ID_MYR_ONE_TIME=
+      - NEXT_PUBLIC_PRICE_ID_SGD_ONE_TIME=
+      - NEXT_PUBLIC_PRICE_ID_MYR_SUBSCRIPTION=
+      - NEXT_PUBLIC_PRICE_ID_SGD_SUBSCRIPTION=
+    depends_on:
+      - backend
+
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    environment:
+      - DATABASE_URL=postgres://postgres:password@db:5432/ritava
+      - STRIPE_SECRET_KEY=
+      - STRIPE_WEBHOOK_SECRET=
+      - PRICE_ID_MYR_ONE_TIME=
+      - PRICE_ID_SGD_ONE_TIME=
+      - PRICE_ID_MYR_SUBSCRIPTION=
+      - PRICE_ID_SGD_SUBSCRIPTION=
+      - RESEND_API_KEY=
+      - RESEND_FROM_EMAIL=no-reply@ritava.com
+      - FRONTEND_URL=http://localhost:3000
+      - META_ACCESS_TOKEN=
+      - META_PIXEL_ID=
+      - TIKTOK_ACCESS_TOKEN=
+      - TIKTOK_PIXEL_ID=
+    depends_on:
+      - db
+
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: ritava
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  nginx:
+    image: nginx:latest
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+    depends_on:
+      - frontend
+      - backend
+
+volumes:
+  pgdata:

@@ -1,0 +1,107 @@
+{
+  "brand": "RITAVA",
+  "tagline": "Life Should Be Healthy & Beautiful",
+  "nav": {
+    "home": "Home",
+    "product": "Product",
+    "subscription": "Subscription",
+    "faq": "FAQ",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "hero": {
+    "title": "Daily Ritual Wellness, Designed for Modern Asian Life",
+    "subtitle": "Consistency over miracle. Clean formulation. Sustainable wellness.",
+    "cta": "Shop the Ritual"
+  },
+  "home": {
+    "ctaSecondary": "Explore Subscription",
+    "pill1": "Clean formulation",
+    "pill2": "Modern Asian lifestyle",
+    "pill3": "Sustainable wellness",
+    "priceLabelMyr": "Malaysia",
+    "priceNoteMyr": "Local MYR pricing",
+    "priceLabelSgd": "Singapore",
+    "priceNoteSgd": "Local SGD pricing",
+    "ritualTitle": "Three-Step Daily Ritual",
+    "ritualSubtitle": "Lightweight, consistent, and designed to fit real routines.",
+    "ritualItems": [
+      "Morning Balance",
+      "Midday Clarity",
+      "Evening Recovery"
+    ],
+    "ritualDescriptions": [
+      "Start your day with clean energy and gentle nourishment.",
+      "Stay focused with calm, steady support for your lifestyle.",
+      "Wind down with restorative ingredients for better recovery."
+    ],
+    "collectionTitle": "The Collection",
+    "collectionSubtitle": "Curated supplements for your daily wellness ritual.",
+    "pillarsTitle": "Our Ritual Standards",
+    "pillarsSubtitle": "Minimal, intentional, and crafted for everyday wellness.",
+    "pillars": [
+      "Consistency over miracle",
+      "Clean formulation, no clutter",
+      "Modern Asian lifestyle inspired",
+      "Sustainable wellness approach"
+    ],
+    "subscriptionTitle": "Members Receive Priority Ritual Care",
+    "subscriptionSubtitle": "Monthly delivery, member pricing, and flexible management.",
+    "subscriptionCta": "Start Subscription"
+  },
+  "ingredients": {
+    "title": "Pure Ingredients",
+    "collagen": "Collagen Peptides",
+    "hyaluronic": "Hyaluronic Acid",
+    "vitaminC": "Vitamin C",
+    "strawberry": "Strawberry Extract"
+  },
+  "benefits": {
+    "title": "Glow From Within",
+    "brighten": "Brighten Skin",
+    "antioxidant": "Anti-Oxidant",
+    "elasticity": "Boost Elasticity",
+    "lines": "Smooth Fine Lines"
+  },
+  "products": {
+    "marine-collagen": {
+      "name": "Marine Collagen+",
+      "description": "Pure hydrolysed marine collagen peptides for skin elasticity and hydration."
+    },
+    "pomegranate-collagen": {
+      "name": "Pomegranate Glow",
+      "description": "Antioxidant-rich pomegranate extract blended with premium collagen."
+    },
+    "collagen-coffee": {
+      "name": "Ritual Coffee",
+      "description": "Your daily caffeine boost infused with skin-loving collagen."
+    },
+    "probiotics": {
+      "name": "Daily Balance",
+      "description": "Essential probiotics to support gut health and inner clarity."
+    },
+    "superfood-powder": {
+      "name": "Superfood Greens",
+      "description": "A nutrient-dense blend of greens for energy and vitality."
+    },
+    "tea-set": {
+      "name": "Morning & Night Tea",
+      "description": "Awaken with Morning Tea and restore with Evening Tea."
+    }
+  },
+  "product": {
+    "title": "RITAVA Daily Ritual",
+    "description": "Minimal, clean formulation for your consistent daily wellness."
+  },
+  "subscription": {
+    "title": "Subscribe & Save",
+    "description": "Flexible monthly delivery. Cancel anytime."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions"
+  },
+  "legal": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  }
+}

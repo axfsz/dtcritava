@@ -1,0 +1,5 @@
+- [x] Admin Page loads without TypeError
+- [x] Cancel Page loads without TypeError
+- [x] FAQ Page loads without TypeError
+- [x] Terms Page loads without TypeError
+- [x] Subscription Page loads without TypeError
