@@ -1,4 +1,4 @@
-import type { Locale } from "../../../lib/i18n";
+import { getDictionary, type Locale } from "../../../lib/i18n";
 
 export default async function CancelPage({
   params
@@ -6,10 +6,12 @@ export default async function CancelPage({
   params: Promise<{ locale: Locale }>;
 }) {
   const { locale } = await params;
+  const dict = await getDictionary(locale);
+  const statusPages = (dict as { statusPages: { cancelTitle: string; cancelBody: string } }).statusPages;
   return (
     <section className="container">
-      <h1>Payment Canceled</h1>
-      <p>Your checkout was canceled. You can resume anytime.</p>
+      <h1>{statusPages.cancelTitle}</h1>
+      <p>{statusPages.cancelBody}</p>
     </section>
   );
 }

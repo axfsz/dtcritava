@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { headers } from "next/headers";
 import { getDictionary, type Locale } from "../../lib/i18n";
 import { products } from "../../lib/products";
 
@@ -10,7 +11,19 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   const dict = await getDictionary(locale);
-  const product = products[0];
+  const dictProducts = dict.products as Record<string, { name: string; description: string }> | undefined;
+  const localizedProducts = products.map((productItem) => ({
+    ...productItem,
+    name: dictProducts?.[productItem.slug]?.name || productItem.name,
+    description: dictProducts?.[productItem.slug]?.description || productItem.description
+  }));
+  const heroProduct = localizedProducts[0];
+  const requestHeaders = headers();
+  const headerCountry =
+    requestHeaders.get("x-country") ||
+    requestHeaders.get("cf-ipcountry") ||
+    requestHeaders.get("x-vercel-ip-country");
+  const currency = headerCountry?.toUpperCase() === "SG" ? "SGD" : "MYR";
 
   const ingredients = [
     { name: dict.ingredients.collagen, image: "/images/collagen.jpg" },
@@ -25,6 +38,12 @@ export default async function HomePage({
     { title: dict.benefits.elasticity, icon: "⤴️" },
     { title: dict.benefits.lines, icon: "😌" },
   ];
+  const home = dict.home as typeof dict.home & {
+    viewCta: string;
+    lifestyleTitle: string;
+    lifestyleSubtitle: string;
+    lifestyleCta: string;
+  };
 
   return (
     <main>
@@ -35,15 +54,15 @@ export default async function HomePage({
             <h1>{dict.hero.title}</h1>
             <p className="muted" style={{ fontSize: '1.2rem' }}>{dict.hero.subtitle}</p>
             <div className="cta-row">
-              <Link className="button" href={`/${locale}/product/${product.slug}`}>
+              <Link className="button" href={`/${locale}/product/${heroProduct.slug}`}>
                 {dict.hero.cta}
               </Link>
             </div>
           </div>
           <div style={{ position: 'relative', height: '500px', background: '#111', borderRadius: '20px', overflow: 'hidden' }}>
              <Image 
-               src={product.image}
-               alt={product.name}
+               src={heroProduct.image}
+               alt={heroProduct.name}
                fill
                style={{ objectFit: 'contain', padding: '40px' }}
                priority
@@ -92,7 +111,7 @@ export default async function HomePage({
         <h2 className="section-title">{dict.home.collectionTitle}</h2>
         <p className="section-subtitle" style={{ textAlign: 'center' }}>{dict.home.collectionSubtitle}</p>
         <div className="grid">
-          {products.map((p) => (
+          {localizedProducts.map((p) => (
             <div key={p.slug} className="card product-card" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
               <div style={{
                  width: '100%',
@@ -115,9 +134,11 @@ export default async function HomePage({
                 {p.description}
               </p>
               <div style={{ marginTop: 'auto', display: 'flex', gap: '12px', alignItems: 'center' }}>
-                <span className="price" style={{ fontSize: '1.1rem' }}>MYR {p.priceMYR}</span>
+                <span className="price" style={{ fontSize: '1.1rem' }}>
+                  {currency} {currency === "SGD" ? p.priceSGD : p.priceMYR}
+                </span>
                 <Link className="button secondary" href={`/${locale}/product/${p.slug}`} style={{ padding: '8px 16px', fontSize: '0.9rem' }}>
-                  View
+                  {home.viewCta}
                 </Link>
               </div>
             </div>
@@ -127,13 +148,12 @@ export default async function HomePage({
 
       <div className="lifestyle-section" style={{ backgroundImage: 'linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(/images/lifestyle.jpg)' }}>
         <div className="lifestyle-overlay">
-          <h2 className="section-title" style={{ marginBottom: '24px' }}>The Daily Ritual</h2>
+          <h2 className="section-title" style={{ marginBottom: '24px' }}>{home.lifestyleTitle}</h2>
           <p style={{ fontSize: '1.2rem', marginBottom: '32px', color: '#ddd' }}>
-            Elevate your morning routine with a taste of luxury.
-            Designed for the modern lifestyle, consistency is key to unlocking your natural radiance.
+            {home.lifestyleSubtitle}
           </p>
-          <Link className="button" href={`/${locale}/product/${product.slug}`}>
-            Shop Now
+          <Link className="button" href={`/${locale}/product/${heroProduct.slug}`}>
+            {home.lifestyleCta}
           </Link>
         </div>
       </div>

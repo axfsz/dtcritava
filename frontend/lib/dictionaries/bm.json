@@ -37,6 +37,10 @@
     ],
     "collectionTitle": "Koleksi Kami",
     "collectionSubtitle": "Suplemen terpilih untuk ritual kesihatan harian anda.",
+    "viewCta": "Lihat",
+    "lifestyleTitle": "Ritual Harian",
+    "lifestyleSubtitle": "Tingkatkan rutin pagi dengan sentuhan mewah. Direka untuk gaya hidup moden, konsisten ialah kunci seri semula jadi.",
+    "lifestyleCta": "Beli Sekarang",
     "pillarsTitle": "Standard Ritual Kami",
     "pillarsSubtitle": "Minimal, bermakna, dan dibina untuk kesejahteraan harian.",
     "pillars": [
@@ -93,15 +97,103 @@
     "title": "Ritual Harian RITAVA",
     "description": "Formulasi bersih dan minimal untuk kesejahteraan harian anda."
   },
+  "productPage": {
+    "badgeNew": "Produk Baharu",
+    "priceMYR": "Harga Malaysia",
+    "priceSGD": "Harga Singapura",
+    "buyOnce": "Beli Sekali",
+    "subscribeSave": "Langgan & Jimat 15%",
+    "cleanTitle": "Formulasi Bersih",
+    "cleanItems": [
+      "✨ Peptida Kolagen Marin",
+      "💧 Asid Hialuronik",
+      "🍊 Vitamin C",
+      "🍓 Ekstrak Strawberi"
+    ],
+    "differenceTitle": "Keistimewaan RITAVA",
+    "differenceCards": [
+      { "title": "Mudah Diserap", "description": "Dioptimumkan untuk penyerapan maksimum." },
+      { "title": "Tanpa Pengisi", "description": "Tiada gula, tiada bahan tiruan." },
+      { "title": "Sumber Lestari", "description": "Bahan berkualiti daripada sumber bertanggungjawab." }
+    ]
+  },
   "subscription": {
     "title": "Langgan & Jimat",
     "description": "Penghantaran bulanan fleksibel. Batal bila-bila."
   },
+  "subscriptionPlans": {
+    "customizeTitle": "Sesuaikan Ritual Anda",
+    "selectProduct": "Pilih Produk",
+    "quantity": "Kuantiti",
+    "deliveryAddress": "Alamat Penghantaran",
+    "street": "Alamat",
+    "city": "Bandar",
+    "postcode": "Poskod",
+    "state": "Negeri",
+    "country": "Negara",
+    "summaryTitle": "Ringkasan Langganan",
+    "productLabel": "Produk",
+    "quantityLabel": "Kuantiti",
+    "frequencyLabel": "Kekerapan",
+    "monthlyLabel": "Bulanan",
+    "totalLabel": "Jumlah",
+    "saveLabel": "Jimat 15%",
+    "perks": [
+      "✨ Penghantaran keutamaan",
+      "✨ Batal atau jeda bila-bila",
+      "✨ Hadiah eksklusif ahli"
+    ],
+    "subscribeCta": "Langgan Sekarang",
+    "termsNote": "Dengan melanggan, anda bersetuju dengan Terma Perkhidmatan.",
+    "countries": {
+      "MY": "Malaysia",
+      "SG": "Singapura"
+    }
+  },
   "faq": {
-    "title": "Soalan Lazim"
+    "title": "Soalan Lazim",
+    "items": [
+      {
+        "question": "Berapa lama untuk nampak hasil?",
+        "answer": "Kebanyakan pelanggan merasai perubahan selepas 4-8 minggu penggunaan konsisten."
+      },
+      {
+        "question": "Selamat digunakan setiap hari?",
+        "answer": "Ya, formulasi direka untuk rutin harian."
+      },
+      {
+        "question": "Adakah penghantaran antarabangsa tersedia?",
+        "answer": "Kami fokus pada Malaysia dan Singapura buat masa ini."
+      },
+      {
+        "question": "Boleh batalkan langganan?",
+        "answer": "Boleh, anda boleh jeda atau batalkan bila-bila masa."
+      },
+      {
+        "question": "Produk halal?",
+        "answer": "Produk menggunakan bahan yang mematuhi keperluan Halal."
+      }
+    ]
   },
   "legal": {
     "privacy": "Dasar Privasi",
-    "terms": "Terma & Syarat"
+    "terms": "Terma & Syarat",
+    "privacyPoints": [
+      "Kami hanya mengumpul data yang diperlukan untuk pesanan anda.",
+      "Data pembayaran diproses secara selamat oleh Stripe.",
+      "Anda boleh minta pemadaman data melalui sokongan."
+    ],
+    "termsPoints": [
+      "Semua pembelian tertakluk kepada polisi bayaran balik dan langganan.",
+      "Langganan diperbaharui automatik kecuali dibatalkan sebelum pembaharuan.",
+      "Penggunaan laman ini bermaksud anda menerima terma."
+    ]
+  },
+  "statusPages": {
+    "successTitle": "Pembayaran Berjaya",
+    "successBody1": "Ritual anda disahkan. Resit akan dihantar melalui emel.",
+    "successBody2": "Terima kasih kerana memilih RITAVA.",
+    "cancelTitle": "Pembayaran Dibatalkan",
+    "cancelBody": "Pembayaran dibatalkan. Anda boleh sambung bila-bila masa."
   }
 }

@@ -37,6 +37,10 @@
     ],
     "collectionTitle": "The Collection",
     "collectionSubtitle": "Curated supplements for your daily wellness ritual.",
+    "viewCta": "View",
+    "lifestyleTitle": "The Daily Ritual",
+    "lifestyleSubtitle": "Elevate your morning routine with a taste of luxury. Designed for the modern lifestyle, consistency is key to unlocking your natural radiance.",
+    "lifestyleCta": "Shop Now",
     "pillarsTitle": "Our Ritual Standards",
     "pillarsSubtitle": "Minimal, intentional, and crafted for everyday wellness.",
     "pillars": [
@@ -93,15 +97,103 @@
     "title": "RITAVA Daily Ritual",
     "description": "Minimal, clean formulation for your consistent daily wellness."
   },
+  "productPage": {
+    "badgeNew": "New Arrival",
+    "priceMYR": "Malaysia Price",
+    "priceSGD": "Singapore Price",
+    "buyOnce": "Buy Once",
+    "subscribeSave": "Subscribe & Save 15%",
+    "cleanTitle": "Clean Formulation",
+    "cleanItems": [
+      "✨ Marine Collagen Peptides",
+      "💧 Hyaluronic Acid",
+      "🍊 Vitamin C Boost",
+      "🍓 Natural Strawberry Extract"
+    ],
+    "differenceTitle": "The RITAVA Difference",
+    "differenceCards": [
+      { "title": "Bio-Available", "description": "Optimized for maximum absorption." },
+      { "title": "No Fillers", "description": "Zero sugar, zero artificial additives." },
+      { "title": "Sustainably Sourced", "description": "Responsibly harvested marine collagen." }
+    ]
+  },
   "subscription": {
     "title": "Subscribe & Save",
     "description": "Flexible monthly delivery. Cancel anytime."
   },
+  "subscriptionPlans": {
+    "customizeTitle": "Customize Your Ritual",
+    "selectProduct": "Select Product",
+    "quantity": "Quantity",
+    "deliveryAddress": "Delivery Address",
+    "street": "Street Address",
+    "city": "City",
+    "postcode": "Postcode",
+    "state": "State",
+    "country": "Country",
+    "summaryTitle": "Subscription Summary",
+    "productLabel": "Product",
+    "quantityLabel": "Quantity",
+    "frequencyLabel": "Frequency",
+    "monthlyLabel": "Monthly",
+    "totalLabel": "Total",
+    "saveLabel": "Save 15%",
+    "perks": [
+      "✨ Free priority shipping",
+      "✨ Cancel or pause anytime",
+      "✨ Exclusive member gifts"
+    ],
+    "subscribeCta": "Subscribe Now",
+    "termsNote": "By subscribing, you agree to our Terms of Service.",
+    "countries": {
+      "MY": "Malaysia",
+      "SG": "Singapore"
+    }
+  },
   "faq": {
-    "title": "Frequently Asked Questions"
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "How long until results?",
+        "answer": "Most customers feel improvements within 4-8 weeks of consistent use."
+      },
+      {
+        "question": "Is it safe for daily use?",
+        "answer": "Yes, the formulation is designed for everyday wellness routines."
+      },
+      {
+        "question": "Do you ship internationally?",
+        "answer": "We currently focus on Malaysia and Singapore."
+      },
+      {
+        "question": "Can I cancel my subscription?",
+        "answer": "You can pause or cancel your subscription at any time."
+      },
+      {
+        "question": "Are your products Halal certified?",
+        "answer": "Our products are made with Halal-compliant ingredients."
+      }
+    ]
   },
   "legal": {
     "privacy": "Privacy Policy",
-    "terms": "Terms & Conditions"
+    "terms": "Terms & Conditions",
+    "privacyPoints": [
+      "We collect only the data required to fulfill your orders.",
+      "Payment data is processed securely by Stripe.",
+      "You can request data deletion by contacting support."
+    ],
+    "termsPoints": [
+      "All purchases are subject to our refund and subscription policies.",
+      "Subscriptions renew automatically unless canceled before renewal.",
+      "Use of the site implies acceptance of these terms."
+    ]
+  },
+  "statusPages": {
+    "successTitle": "Payment Successful",
+    "successBody1": "Your ritual is confirmed. A receipt will arrive by email.",
+    "successBody2": "Thank you for choosing RITAVA.",
+    "cancelTitle": "Payment Canceled",
+    "cancelBody": "Your checkout was canceled. You can resume anytime."
   }
 }

@@ -7,13 +7,19 @@ export default async function PrivacyPage({
 }) {
   const { locale } = await params;
   const dict = await getDictionary(locale);
+  const legal = dict.legal as { privacy: string; privacyPoints?: string[] };
+  const points = legal.privacyPoints || [
+    "We collect only the data required to fulfill your orders.",
+    "Payment data is processed securely by Stripe.",
+    "You can request data deletion by contacting support."
+  ];
   return (
     <section className="container">
-      <h1>{dict.legal.privacy}</h1>
+      <h1>{legal.privacy}</h1>
       <div className="card">
-        <p>We collect only the data required to fulfill your orders.</p>
-        <p>Payment data is processed securely by Stripe.</p>
-        <p>You can request data deletion by contacting support.</p>
+        {points.map((item) => (
+          <p key={item}>{item}</p>
+        ))}
       </div>
     </section>
   );

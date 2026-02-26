@@ -7,13 +7,19 @@ export default async function TermsPage({
 }) {
   const { locale } = await params;
   const dict = await getDictionary(locale);
+  const legal = dict.legal as { terms: string; termsPoints?: string[] };
+  const points = legal.termsPoints || [
+    "All purchases are subject to our refund and subscription policies.",
+    "Subscriptions renew automatically unless canceled before renewal.",
+    "Use of the site implies acceptance of these terms."
+  ];
   return (
     <section className="container">
-      <h1>{dict.legal.terms}</h1>
+      <h1>{legal.terms}</h1>
       <div className="card">
-        <p>All purchases are subject to our refund and subscription policies.</p>
-        <p>Subscriptions renew automatically unless canceled before renewal.</p>
-        <p>Use of the site implies acceptance of these terms.</p>
+        {points.map((item) => (
+          <p key={item}>{item}</p>
+        ))}
       </div>
     </section>
   );

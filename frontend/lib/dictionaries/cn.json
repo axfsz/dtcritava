@@ -37,6 +37,10 @@
     ],
     "collectionTitle": "产品系列",
     "collectionSubtitle": "为您的每日健康仪式精选的补充剂。",
+    "viewCta": "查看",
+    "lifestyleTitle": "每日仪式",
+    "lifestyleSubtitle": "用更精致的方式开启清晨。为现代生活方式设计，坚持让光采自然显现。",
+    "lifestyleCta": "立即选购",
     "pillarsTitle": "我们的仪式标准",
     "pillarsSubtitle": "简约、专注，为长期健康而生。",
     "pillars": [
@@ -93,15 +97,103 @@
     "title": "瑞活堂每日仪式",
     "description": "以简约洁净配方打造的日常营养，稳健持久。"
   },
+  "productPage": {
+    "badgeNew": "新品上市",
+    "priceMYR": "马来西亚价格",
+    "priceSGD": "新加坡价格",
+    "buyOnce": "单次购买",
+    "subscribeSave": "订阅立省 15%",
+    "cleanTitle": "洁净配方",
+    "cleanItems": [
+      "✨ 海洋胶原蛋白肽",
+      "💧 透明质酸",
+      "🍊 维生素 C",
+      "🍓 草莓提取物"
+    ],
+    "differenceTitle": "瑞活堂标准",
+    "differenceCards": [
+      { "title": "高吸收", "description": "优化配方，提升吸收效率。" },
+      { "title": "无多余添加", "description": "零糖、零人工添加。" },
+      { "title": "可持续来源", "description": "责任采购的优质原料。" }
+    ]
+  },
   "subscription": {
     "title": "订阅更省心",
     "description": "灵活月度配送，随时取消。"
   },
+  "subscriptionPlans": {
+    "customizeTitle": "定制你的仪式",
+    "selectProduct": "选择产品",
+    "quantity": "数量",
+    "deliveryAddress": "配送地址",
+    "street": "详细地址",
+    "city": "城市",
+    "postcode": "邮编",
+    "state": "州/省",
+    "country": "国家",
+    "summaryTitle": "订阅摘要",
+    "productLabel": "产品",
+    "quantityLabel": "数量",
+    "frequencyLabel": "频率",
+    "monthlyLabel": "每月",
+    "totalLabel": "合计",
+    "saveLabel": "立省 15%",
+    "perks": [
+      "✨ 会员优先配送",
+      "✨ 随时取消或暂停",
+      "✨ 会员专属赠礼"
+    ],
+    "subscribeCta": "立即订阅",
+    "termsNote": "订阅即表示同意相关服务条款。",
+    "countries": {
+      "MY": "马来西亚",
+      "SG": "新加坡"
+    }
+  },
   "faq": {
-    "title": "常见问题"
+    "title": "常见问题",
+    "items": [
+      {
+        "question": "多久能感受到变化？",
+        "answer": "多数用户在持续使用 4-8 周后感到状态改善。"
+      },
+      {
+        "question": "可以每天使用吗？",
+        "answer": "可以，配方为日常使用设计。"
+      },
+      {
+        "question": "是否支持国际配送？",
+        "answer": "目前专注马来西亚与新加坡配送。"
+      },
+      {
+        "question": "订阅可以取消吗？",
+        "answer": "可以，订阅支持随时暂停或取消。"
+      },
+      {
+        "question": "产品是否清真？",
+        "answer": "产品使用清真合规原料。"
+      }
+    ]
   },
   "legal": {
     "privacy": "隐私政策",
-    "terms": "条款条件"
+    "terms": "条款条件",
+    "privacyPoints": [
+      "仅收集完成订单所需信息。",
+      "支付数据由 Stripe 安全处理。",
+      "可联系支持请求删除数据。"
+    ],
+    "termsPoints": [
+      "所有购买遵循退款与订阅政策。",
+      "订阅将自动续费，续费前可取消。",
+      "使用本站即视为同意相关条款。"
+    ]
+  },
+  "statusPages": {
+    "successTitle": "支付成功",
+    "successBody1": "订单已确认，收据将发送到您的邮箱。",
+    "successBody2": "感谢选择瑞活堂。",
+    "cancelTitle": "支付已取消",
+    "cancelBody": "本次支付已取消，您可以随时重新购买。"
   }
 }

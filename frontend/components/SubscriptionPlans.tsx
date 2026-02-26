@@ -14,25 +14,50 @@ type Product = {
   priceSGD: number;
 };
 
-const products: Product[] = [
-  { slug: "marine-collagen", name: "Marine Collagen+", priceMYR: 198, priceSGD: 59 },
-  { slug: "pomegranate-collagen", name: "Pomegranate Glow", priceMYR: 208, priceSGD: 62 },
-  { slug: "collagen-coffee", name: "Ritual Coffee", priceMYR: 188, priceSGD: 56 },
-  { slug: "probiotics", name: "Daily Balance", priceMYR: 178, priceSGD: 53 },
-  { slug: "superfood-powder", name: "Superfood Greens", priceMYR: 218, priceSGD: 65 },
-  { slug: "tea-set", name: "Morning & Night Tea", priceMYR: 168, priceSGD: 49 },
-];
+type SubscriptionLabels = {
+  customizeTitle: string;
+  selectProduct: string;
+  quantity: string;
+  deliveryAddress: string;
+  street: string;
+  city: string;
+  postcode: string;
+  state: string;
+  country: string;
+  summaryTitle: string;
+  productLabel: string;
+  quantityLabel: string;
+  frequencyLabel: string;
+  monthlyLabel: string;
+  totalLabel: string;
+  saveLabel: string;
+  perks: string[];
+  subscribeCta: string;
+  termsNote: string;
+  countries: {
+    MY: string;
+    SG: string;
+  };
+};
 
-export default function SubscriptionPlans({ locale }: { locale: string }) {
+export default function SubscriptionPlans({
+  locale,
+  products,
+  labels
+}: {
+  locale: string;
+  products: Product[];
+  labels: SubscriptionLabels;
+}) {
   const [pricing, setPricing] = useState<PricingResponse | null>(null);
-  const [selectedProduct, setSelectedProduct] = useState<string>(products[0].slug);
+  const [selectedProduct, setSelectedProduct] = useState<string>(products[0]?.slug || "");
   const [quantity, setQuantity] = useState<number>(1);
   const [address, setAddress] = useState({
     street: "",
     city: "",
     state: "",
     zip: "",
-    country: "Malaysia"
+    country: labels.countries.MY
   });
 
   const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || "";
@@ -46,7 +71,10 @@ export default function SubscriptionPlans({ locale }: { locale: string }) {
         if (response.ok) {
           const data = await response.json();
           setPricing(data);
-          setAddress(prev => ({ ...prev, country: data.currency === "SGD" ? "Singapore" : "Malaysia" }));
+          setAddress((prev) => ({
+            ...prev,
+            country: data.currency === "SGD" ? labels.countries.SG : labels.countries.MY
+          }));
         }
       } catch (error) {
         console.error("Failed to load pricing", error);
@@ -56,7 +84,7 @@ export default function SubscriptionPlans({ locale }: { locale: string }) {
   }, [backendUrl]);
 
   const currency = pricing?.currency || "MYR";
-  const currentProduct = products.find(p => p.slug === selectedProduct) || products[0];
+  const currentProduct = products.find((p) => p.slug === selectedProduct) || products[0];
   const unitPrice = currency === "SGD" ? currentProduct.priceSGD : currentProduct.priceMYR;
   const totalPrice = (unitPrice * quantity * 0.85).toFixed(2); // 15% off for subscription
 
@@ -67,26 +95,25 @@ export default function SubscriptionPlans({ locale }: { locale: string }) {
     : process.env.NEXT_PUBLIC_PRICE_ID_MYR_SUBSCRIPTION || "";
 
   return (
-    <div className="grid" style={{ gridTemplateColumns: "1fr 1fr", gap: "40px", alignItems: "start" }}>
-      {/* Configuration Form */}
+    <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "40px", alignItems: "start" }}>
       <div className="card stack">
-        <h3>Customize Your Ritual</h3>
+        <h3>{labels.customizeTitle}</h3>
         
         <div className="form-group">
-          <label className="label">Select Product</label>
+          <label className="label">{labels.selectProduct}</label>
           <select 
             className="input"
             value={selectedProduct}
             onChange={(e) => setSelectedProduct(e.target.value)}
           >
-            {products.map(p => (
+            {products.map((p) => (
               <option key={p.slug} value={p.slug}>{p.name}</option>
             ))}
           </select>
         </div>
 
         <div className="form-group">
-          <label className="label">Quantity</label>
+          <label className="label">{labels.quantity}</label>
           <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
             <button 
               className="button secondary" 
@@ -103,10 +130,10 @@ export default function SubscriptionPlans({ locale }: { locale: string }) {
         </div>
 
         <div className="form-group">
-          <label className="label">Delivery Address</label>
+          <label className="label">{labels.deliveryAddress}</label>
           <input 
             className="input" 
-            placeholder="Street Address" 
+            placeholder={labels.street} 
             value={address.street}
             onChange={(e) => setAddress({...address, street: e.target.value})}
             style={{ marginBottom: "10px" }}
@@ -114,20 +141,20 @@ export default function SubscriptionPlans({ locale }: { locale: string }) {
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "10px" }}>
             <input 
               className="input" 
-              placeholder="City" 
+              placeholder={labels.city} 
               value={address.city}
               onChange={(e) => setAddress({...address, city: e.target.value})}
             />
             <input 
               className="input" 
-              placeholder="Postcode" 
+              placeholder={labels.postcode} 
               value={address.zip}
               onChange={(e) => setAddress({...address, zip: e.target.value})}
             />
           </div>
           <input 
             className="input" 
-            placeholder="State" 
+            placeholder={labels.state} 
             value={address.state}
             onChange={(e) => setAddress({...address, state: e.target.value})}
             style={{ marginTop: "10px" }}
@@ -141,43 +168,42 @@ export default function SubscriptionPlans({ locale }: { locale: string }) {
         </div>
       </div>
 
-      {/* Summary Card */}
       <div className="card stack" style={{ border: "1px solid var(--color-gold)", background: "rgba(255,215,0,0.05)" }}>
-        <h3>Subscription Summary</h3>
+        <h3>{labels.summaryTitle}</h3>
         <ul className="list" style={{ marginBottom: "20px" }}>
           <li style={{ display: "flex", justifyContent: "space-between" }}>
-            <span>Product:</span>
+            <span>{labels.productLabel}</span>
             <span>{currentProduct.name}</span>
           </li>
           <li style={{ display: "flex", justifyContent: "space-between" }}>
-            <span>Quantity:</span>
+            <span>{labels.quantityLabel}</span>
             <span>{quantity}</span>
           </li>
           <li style={{ display: "flex", justifyContent: "space-between" }}>
-            <span>Frequency:</span>
-            <span>Monthly</span>
+            <span>{labels.frequencyLabel}</span>
+            <span>{labels.monthlyLabel}</span>
           </li>
           <li style={{ display: "flex", justifyContent: "space-between", marginTop: "10px", fontWeight: "bold", color: "var(--color-gold)" }}>
-            <span>Total (Save 15%):</span>
-            <span>{currency} {totalPrice} / month</span>
+            <span>{labels.totalLabel} ({labels.saveLabel}):</span>
+            <span>{currency} {totalPrice} / {labels.monthlyLabel}</span>
           </li>
         </ul>
 
         <div className="stack" style={{ gap: "10px", fontSize: "0.9rem", color: "#ccc" }}>
-          <p>✨ Free priority shipping</p>
-          <p>✨ Cancel or pause anytime</p>
-          <p>✨ Exclusive member gifts</p>
+          {labels.perks.map((perk) => (
+            <p key={perk}>{perk}</p>
+          ))}
         </div>
 
         <div style={{ marginTop: "20px" }}>
           <CheckoutButton
-            label="Subscribe Now"
+            label={labels.subscribeCta}
             mode="subscription"
             priceId={priceIdSubscription}
             locale={locale}
           />
           <p style={{ fontSize: "0.8rem", textAlign: "center", marginTop: "10px", color: "#888" }}>
-            By subscribing, you agree to our Terms of Service.
+            {labels.termsNote}
           </p>
         </div>
       </div>

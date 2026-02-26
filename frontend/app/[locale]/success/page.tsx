@@ -1,4 +1,4 @@
-import type { Locale } from "../../../lib/i18n";
+import { getDictionary, type Locale } from "../../../lib/i18n";
 import PurchaseTracker from "../../../components/PurchaseTracker";
 
 export default async function SuccessPage({
@@ -7,12 +7,14 @@ export default async function SuccessPage({
   params: Promise<{ locale: Locale }>;
 }) {
   const { locale } = await params;
+  const dict = await getDictionary(locale);
+  const statusPages = (dict as { statusPages: { successTitle: string; successBody1: string; successBody2: string } }).statusPages;
   return (
     <section className="container">
       <PurchaseTracker />
-      <h1>Payment Successful</h1>
-      <p>Your ritual is confirmed. A receipt will arrive by email.</p>
-      <p>Thank you for choosing RITAVA.</p>
+      <h1>{statusPages.successTitle}</h1>
+      <p>{statusPages.successBody1}</p>
+      <p>{statusPages.successBody2}</p>
     </section>
   );
 }
